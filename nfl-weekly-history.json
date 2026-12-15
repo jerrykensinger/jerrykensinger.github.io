@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T13:26:54.901566Z",
+  "updated_at": "2026-12-15T11:55:32.947314Z",
   "weeks": [
     {
       "week": 1,
@@ -2546,6 +2546,203 @@
           "home": "Seattle Seahawks",
           "winner": "Seattle Seahawks",
           "correct": 10,
+          "picked": 10,
+          "lone_correct": null,
+          "push": false
+        }
+      ]
+    },
+    {
+      "week": 14,
+      "records": {
+        "IDC": {
+          "correct": 11,
+          "wrong": 4
+        },
+        "SICK": {
+          "correct": 10,
+          "wrong": 5
+        },
+        "SMS": {
+          "correct": 9,
+          "wrong": 6
+        },
+        "SLOTH": {
+          "correct": 10,
+          "wrong": 5
+        },
+        "CURLZ99": {
+          "correct": 8,
+          "wrong": 7
+        },
+        "DESKO": {
+          "correct": 10,
+          "wrong": 5
+        },
+        "LL": {
+          "correct": 12,
+          "wrong": 3
+        },
+        "PUGTERA": {
+          "correct": 10,
+          "wrong": 5
+        },
+        "GADGET": {
+          "correct": 0,
+          "wrong": 15
+        },
+        "ISPY": {
+          "correct": 7,
+          "wrong": 8
+        }
+      },
+      "games": [
+        {
+          "game": 1,
+          "away": "Minnesota Vikings",
+          "home": "New England Patriots",
+          "winner": "Minnesota Vikings",
+          "correct": 6,
+          "picked": 10,
+          "lone_correct": null,
+          "push": false
+        },
+        {
+          "game": 2,
+          "away": "Kansas City Chiefs",
+          "home": "Cincinnati Bengals",
+          "winner": "Cincinnati Bengals",
+          "correct": 1,
+          "picked": 10,
+          "lone_correct": "PUGTERA",
+          "push": false
+        },
+        {
+          "game": 3,
+          "away": "Atlanta Falcons",
+          "home": "Cleveland Browns",
+          "winner": "Cleveland Browns",
+          "correct": 8,
+          "picked": 10,
+          "lone_correct": null,
+          "push": false
+        },
+        {
+          "game": 4,
+          "away": "Tennessee Titans",
+          "home": "Detroit Lions",
+          "winner": "Detroit Lions",
+          "correct": 9,
+          "picked": 10,
+          "lone_correct": null,
+          "push": false
+        },
+        {
+          "game": 5,
+          "away": "Chicago Bears",
+          "home": "Miami Dolphins",
+          "winner": "Chicago Bears",
+          "correct": 9,
+          "picked": 10,
+          "lone_correct": null,
+          "push": false
+        },
+        {
+          "game": 6,
+          "away": "Denver Broncos",
+          "home": "New York Jets",
+          "winner": "Denver Broncos",
+          "correct": 7,
+          "picked": 10,
+          "lone_correct": null,
+          "push": false
+        },
+        {
+          "game": 7,
+          "away": "Indianapolis Colts",
+          "home": "Philadelphia Eagles",
+          "winner": "Indianapolis Colts",
+          "correct": 1,
+          "picked": 10,
+          "lone_correct": "SLOTH",
+          "push": false
+        },
+        {
+          "game": 8,
+          "away": "Houston Texans",
+          "home": "Washington Commanders",
+          "winner": "Washington Commanders",
+          "correct": 2,
+          "picked": 10,
+          "lone_correct": null,
+          "push": false
+        },
+        {
+          "game": 9,
+          "away": "New Orleans Saints",
+          "home": "Carolina Panthers",
+          "winner": "Carolina Panthers",
+          "correct": 7,
+          "picked": 10,
+          "lone_correct": null,
+          "push": false
+        },
+        {
+          "game": 10,
+          "away": "Tampa Bay Buccaneers",
+          "home": "Baltimore Ravens",
+          "winner": "Tampa Bay Buccaneers",
+          "correct": 5,
+          "picked": 10,
+          "lone_correct": null,
+          "push": false
+        },
+        {
+          "game": 11,
+          "away": "Los Angeles Chargers",
+          "home": "Las Vegas Raiders",
+          "winner": "Los Angeles Chargers",
+          "correct": 1,
+          "picked": 10,
+          "lone_correct": "SLOTH",
+          "push": false
+        },
+        {
+          "game": 12,
+          "away": "Los Angeles Rams",
+          "home": "San Francisco 49ers",
+          "winner": "San Francisco 49ers",
+          "correct": 9,
+          "picked": 10,
+          "lone_correct": null,
+          "push": false
+        },
+        {
+          "game": 13,
+          "away": "New York Giants",
+          "home": "Seattle Seahawks",
+          "winner": "Seattle Seahawks",
+          "correct": 9,
+          "picked": 10,
+          "lone_correct": null,
+          "push": false
+        },
+        {
+          "game": 14,
+          "away": "Buffalo Bills",
+          "home": "Green Bay Packers",
+          "winner": "Buffalo Bills",
+          "correct": 9,
+          "picked": 10,
+          "lone_correct": null,
+          "push": false
+        },
+        {
+          "game": 15,
+          "away": "Pittsburgh Steelers",
+          "home": "Jacksonville Jaguars",
+          "winner": "Jacksonville Jaguars",
+          "correct": 4,
           "picked": 10,
           "lone_correct": null,
           "push": false
